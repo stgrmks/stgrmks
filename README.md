@@ -58,12 +58,6 @@ I'm a developer at [Comsysto](https://www.comsystoreply.com). Day to day, I buil
 
 **Fingerprint:** `56E9 0F77 7577 9CE6 A979  6DF8 9630 054E DAC7 F224` (rsa3072, expires 2027-12-14)
 
-```sh
-curl -s https://api.github.com/users/stgrmks/gpg_keys \
-  | jq -r '.[] | select(.key_id=="9630054EDAC7F224") | .raw_key' \
-  | gpg --import
-```
-
 <details>
 <summary>Show full PGP public key</summary>
 
