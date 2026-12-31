@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Skate skier">
+  <!-- poles, swept up behind after the push -->
+  <path d="M30 17 12 5M47 18 36 2" stroke="#8b98a5" stroke-width="2"/>
+  <!-- skis under the boots, splayed for the skating push -->
+  <path d="M5 51.500 53 43Q57 42.300 59 39.500" stroke="#2f6fd0" stroke-width="3.200"/>
+  <path d="M14 53 55 60Q59 60.700 61.500 58" stroke="#4a8df0" stroke-width="3.200"/>
+  <!-- light edge that keeps the dark suit visible in dark mode -->
+  <g stroke="#c3ccd6">
+    <path d="M39 31 29 40 17 48.500" stroke-width="8.600"/>
+    <path d="M40 31 45 41 43 51" stroke-width="9.100"/>
+    <path d="M46 20 37 13 30 17" stroke-width="7.600"/>
+    <path d="M40 30 47 22" stroke-width="13.600"/>
+    <circle cx="55" cy="13" r="5.800" stroke-width="2.600"/>
+  </g>
+  <!-- extended pushing leg, gliding leg, swept-back arm -->
+  <path d="M39 31 29 40 17 48.500" stroke="#1d2430" stroke-width="6"/>
+  <path d="M40 31 45 41 43 51" stroke="#2c3543" stroke-width="6.500"/>
+  <path d="M46 20 37 13 30 17" stroke="#1d2430" stroke-width="5"/>
+  <!-- torso with race bib -->
+  <path d="M40 30 47 22" stroke="#2c3543" stroke-width="11"/>
+  <path d="M43 26.600 47 22" stroke="#2f6fd0" stroke-width="11"/>
+  <!-- head, hair and headband -->
+  <circle cx="55" cy="13" r="5.800" fill="#f0c9a4"/>
+  <path d="M49.200 13A5.800 5.800 0 0 1 60.500 11Z" fill="#4a3428"/>
+  <path d="M50 11.800 60 10.400" stroke="#f0529c" stroke-width="3.200"/>
+</svg>

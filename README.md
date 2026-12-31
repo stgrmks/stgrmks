@@ -7,7 +7,7 @@ I'm a developer at [Comsysto](https://www.comsystoreply.com). Day to day, I buil
 ## 🛰️ Currently
 
 - 🗺️ Wrangling geometries, tiles and spatial queries at work
-- 🚴⛷️ Out on the bike or on cross-country skis whenever I can
+- 🚴<img src="assets/cross-country-skier.svg" alt="Skate skier" width="20" height="20" align="top"> Out on the bike or on cross-country skis whenever I can
 - 💬 Happy to chat about anything
 
 ## 🧰 Tech
