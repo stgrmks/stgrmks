@@ -1,34 +1,69 @@
 # Hey there! 👋
-I´m a Developer working at [Comsysto](https://www.comsystoreply.com). My daily work revolves around handling / processing geospatial data for various use cases.
 
-## Technologies
+> *Making sense of coordinates, one geometry at a time.* 🗺️
+
+I'm a developer at [Comsysto](https://www.comsystoreply.com). Day to day, I build things that ingest, process and serve geospatial data.
+
+## 🛰️ Currently
+
+- 🗺️ Wrangling geometries, tiles and spatial queries at work
+- 🚴⛷️ Out on the bike or on cross-country skis whenever I can
+- 💬 Happy to chat about anything
+
+## 🧰 Tech
 
 **Frameworks**
 
-<img title="Spring" alt="Spring" width="40px" src="https://raw.githubusercontent.com/github/explore/8ab0be27a8c97992e4930e630e2d68ba8d819183/topics/spring/spring.png"><img title="ActiveMQ" alt="ActiveMQ" width="40px" src="https://avatars.githubusercontent.com/u/47359?s=48&v=4"><img title="Jakarta" alt="Jakarta" width="40px" src="https://avatars.githubusercontent.com/u/36201228?s=48&v=4"><img title="Fastapi" alt="Fastapi" width="40px" src="https://camo.githubusercontent.com/580b7032c938b3cbf4f2547383a8d43d86aba159622747f1993b0e45c04f0665/68747470733a2f2f666173746170692e7469616e676f6c6f2e636f6d2f696d672f6c6f676f2d6d617267696e2f6c6f676f2d7465616c2e706e67"><img title="Scrapy" alt="Scrapy" width="40px" src="https://avatars.githubusercontent.com/u/733635?s=48&v=4">
+![Spring](https://img.shields.io/badge/Spring-6DB33F?style=flat-square&logo=spring&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![ActiveMQ Artemis](https://img.shields.io/badge/ActiveMQ_Artemis-D22128?style=flat-square&logo=apache&logoColor=white)
+![Jakarta EE](https://img.shields.io/badge/Jakarta_EE-F7931E?style=flat-square&logo=eclipse&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+![React](https://img.shields.io/badge/React-087EA4?style=flat-square&logo=react&logoColor=white)
 
 **Databases**
 
-<img title="Postgres" alt="Postgres" width="40px" src="https://avatars.githubusercontent.com/u/177543?s=48&v=4"><img title="Postgis" alt="Postgis" width="40px" src="https://avatars.githubusercontent.com/u/1759716?s=200&v=4"><img title="MongoDB" alt="MongoDB" width="40px" src="https://raw.githubusercontent.com/github/explore/master/topics/mongodb/mongodb.png"><img title="ElasticSearch" alt="ElasticSearch" width="40px" src="https://raw.githubusercontent.com/github/explore/master/topics/elasticsearch/elasticsearch.png">
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white)
+![PostGIS](https://img.shields.io/badge/PostGIS-336791?style=flat-square&logo=postgresql&logoColor=white)
 
 **Infrastructure**
 
-<img title="AWS" alt="AWS" width="40px" src="https://raw.githubusercontent.com/github/explore/main/topics/aws/aws.png"><img title="GCP" alt="GCP" width="40px" src="https://avatars.githubusercontent.com/u/2810941?s=200&v=4"><img title="Kubernetes" alt="Kubernetes" width="40px" src="https://raw.githubusercontent.com/github/explore/main/topics/kubernetes/kubernetes.png">
+![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Podman](https://img.shields.io/badge/Podman-892CA0?style=flat-square&logo=podman&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
+![NVIDIA DGX Spark](https://img.shields.io/badge/NVIDIA_DGX_Spark-76B900?style=flat-square&logo=nvidia&logoColor=white)
+![Open-source LLMs](https://img.shields.io/badge/Open--source_LLMs-FFD21E?style=flat-square)
 
 **Toolchain**
 
-<img title="NixOS" alt="NixOS" width="40px" src="https://avatars.githubusercontent.com/u/487568?s=200&v=4"><img title="ZSH" alt="ZSH" width="40px" src="https://avatars.githubusercontent.com/u/567410?s=48&v=4"><img title="OhMyZSH" alt="OhMyZSH" width="40px" src="https://avatars.githubusercontent.com/u/22552083?s=48&v=4"><img title="IntelliJ" alt="IntelliJ" width="40px" src="https://avatars.githubusercontent.com/u/878437?s=48&v=4"><img title="Sublime" alt="Sublime" width="40px" src="https://avatars.githubusercontent.com/u/684879?s=200&v=4">
+![opencode](https://img.shields.io/badge/opencode-111111?style=flat-square)
+![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=flat-square&logo=intellijidea&logoColor=white)
+![kitty](https://img.shields.io/badge/kitty-784421?style=flat-square&logo=kitty&logoColor=white)
+![Zsh](https://img.shields.io/badge/Zsh-F15A24?style=flat-square&logo=zsh&logoColor=white)
+![Zed](https://img.shields.io/badge/Zed-084CCF?style=flat-square&logo=zedindustries&logoColor=white)
+![Obsidian](https://img.shields.io/badge/Obsidian-7C3AED?style=flat-square&logo=obsidian&logoColor=white)
 
-## Contact
-<a href="mailto:m.steger@pm.me"><img title="Mail" alt="Mail" width="40px" src="https://avatars.githubusercontent.com/u/6953970?s=200&v=4"></a>
-<a href="https://www.linkedin.com/in/markus-s-749035150/"><img title="LinkedIn" alt="LinkedIn" width="40px" src="https://avatars.githubusercontent.com/u/357098?s=200&v=4"></a>
-<a href="https://www.kaggle.com/stgrmks"><img title="Kaggle" alt="Kaggle" width="40px" src="https://avatars.githubusercontent.com/u/1336944?s=200&v=4"></a>
+## 📫 Contact
 
-## Public Key
+[![Mail](https://img.shields.io/badge/Mail-m.steger%40pm.me-6D4AFF?style=flat-square&logo=protonmail&logoColor=white)](mailto:m.steger@pm.me)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Markus_S.-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/markus-s-749035150/)
+[![Kaggle](https://img.shields.io/badge/Kaggle-stgrmks-20BEFF?style=flat-square&logo=kaggle&logoColor=white)](https://www.kaggle.com/stgrmks)
+
+## 🔐 Public Key
+
+**Fingerprint:** `9CF4 3428 32A7 554C 6874  025D C8FB FEAF E3C8 04F2` (rsa4096)
+
+```sh
+curl -s https://github.com/stgrmks.gpg | gpg --import
+```
 
 <details>
-  
-<summary></summary>
+<summary>Show full PGP public key</summary>
 
 ```
 -----BEGIN PGP PUBLIC KEY BLOCK-----
@@ -87,5 +122,3 @@ Z2VN7t+P/BBBx6d6yzciC9YNxZLRu/eq+yPn3y9nQATOCkW59P417Itzzj4=
 ```
 
 </details>
-
-
